@@ -1,0 +1,110 @@
+<?php
+return [
+    'settings' => '设置',
+    'user_settings' => '用户设置',
+    'account_settings' => '账号设置',
+    'app_settings' => '应用程序设置',
+    'system_settings' => '系统设置',
+    'guest_settings' => '访客设置',
+
+    'locale' => '语言',
+    'timezone' => '时区',
+    'date_format' => '日期格式',
+    'time_format' => '时间格式',
+    'listitem_count' => '列表中的项目数',
+
+    'links_new_tab' => '始终在新的标签页打开外部链接',
+
+    'markdown_for_text' => '启用Markdown使用描述和注释',
+
+    'privacy' => '隐私',
+    'profile_privacy' => '以下设置适用于客人可见的用户配置文件。',
+    'profile_is_public' => '个人资料是公开的',
+    'default_visibility_help' => '以下设置定义了添加新链接、列表、备注和标记时的默认可见性。',
+    'links_default_visibility' => '默认链接可见性',
+    'notes_default_visibility' => '默认备注可见性',
+    'lists_default_visibility' => '默认列表可见性',
+    'tags_default_visibility' => '默认标签可见性',
+
+    'archive_backups' => 'Wayback Machine 备份',
+    'archive_backups_help' => '如果启用，LinkAce将告诉<a href="https://archive.org/"> Wayback Machine </a>备份您的链接。 Wayback Machine由非营利组织Internet Archive提供支持。 请考虑<a href="https://archive.org/donate/">捐赠给Internet Archive </a>。',
+    'archive_backups_enabled' => '启用备份',
+    'archive_backups_enabled_help' => '如果启用，非私人链接将存档在 Internet Archive 中。',
+    'archive_private_backups_enabled' => '启用私密链接备份',
+    'archive_private_backups_enabled_help' => '如果启用，也将保存私有链接。必须启用备份。',
+
+    'link_display_mode' => '链接显示模式',
+    'display_mode' => '链接显示为',
+    'display_mode_list_simple' => '以简单列表形式显示链接',
+    'display_mode_list_detailed' => '以详细列表形式显示链接',
+    'display_mode_cards' => '将链接显示为卡片',
+
+    'sharing' => '链接共享',
+    'guest_sharing' => '访客链接共享',
+    'sharing_help' => '启用您想要显示链接的所有服务，以便能够轻松地通过单击分享链接。',
+    'sharing_toggle' => '切换所有开关',
+
+    'darkmode_setting' => '夜间模式',
+    'darkmode_help' => '您可以选择永久开启或根据您的设备设置自动开启。 (<small><a href="https://caniuse.com/#search=prefers-color-scheme">点击这里检查</a> 如果您的浏览器支持自动检测</small>)',
+    'darkmode_disabled' => '已禁用',
+    'darkmode_auto' => '自动开启',
+    'darkmode_permanent' => '始终开启',
+
+    'save_settings' => '保存设置',
+    'settings_saved' => '设置已更新！',
+
+    'bookmarklet' => '小书签',
+    'bookmarklet_button' => '拖动至您的书签栏或右键保存至书签',
+    'bookmarklet_help' => '将小书签添加到您的浏览器中，以便您从访问的站点快速添加链接，而无需手动打开 LinkAce 。',
+
+    'change_password' => '修改密码',
+    'old_password' => '旧密码',
+    'new_password' => '新密码',
+    'new_password2' => '重复输入新密码',
+    'password_updated' => '密码修改完成！',
+    'old_password_invalid' => '旧密码无效！',
+
+    'two_factor_auth' => '双重验证',
+    'two_factor_enable' => '启用双重验证',
+    'two_factor_disable' => '禁用双重验证',
+    'two_factor_setup_app' => '已启用双重验证。请通过扫描以下二维码来配置您的身份验证设备。',
+    'two_factor_setup_url' => '二维码无法正常工作？您也可以直接使用此链接。',
+    'two_factor_recovery_codes' => '将恢复码存储在安全密码管理器中。 如果您的双重验证设备丢失，它们可以用来恢复对您账户的使用。',
+    'two_factor_recovery_codes_view' => '查看恢复码',
+    'two_factor_regenerate_recovery_codes' => '生成新的恢复码',
+
+    'page_title' => '页面标题',
+    'logo_text' => '自定义徽标文字',
+    'guest_access' => '启用访客访问',
+    'guest_access_help' => '如果启用，访客将能够看到所有非私密链接。',
+    'custom_header_content' => '自定义标题内容',
+    'custom_header_content_help' => '此处输入的内容将放置在所有LinkAce网站的 &lt;/head&gt; 标签之前。 有助于放置分析或自定义脚本。注意：内容不会逃脱，可能会破坏网站！',
+
+    'additional_footer_link' => '页脚中的附加链接',
+    'additional_footer_link_url' => '链接网址',
+    'additional_footer_link_text' => '链接文本',
+
+    'contact_page' => '联系/简介页面',
+    'contact_page_info' => '联系/关于页面可用于显示有关书签的其他信息。链接在页脚可见。支持 Markdown。',
+    'contact_page_enabled' => '启用联系/关于页面',
+    'contact_page_title' => '自定义页面标题',
+    'contact_page_content' => '页面内容',
+
+    'cron_token' => 'Cron 令牌',
+    'cron_token_generate' => '生成令牌',
+    'cron_token_generate_confirm' => '您确定要生成新令牌吗？',
+    'cron_token_help' => '使用 cron 令牌来运行 cron 服务以检查死链接或运行备份。',
+    'cron_token_url' => '将你的cron点到以下URL： <span class="cron-token-url">:route</span>',
+    'cron_token_generate_info' => '注意：如果你已经有一个cron token，生成一个新的 cron 任务将会中断现有的 cron 任务！',
+    'cron_token_generate_failure' => '无法生成新的 cron 令牌。请检查您的浏览器控制台和应用程序日志以获取更多信息。',
+    'cron_token_auth_failure' => '提供的 cron 令牌无效',
+    'cron_execute_successful' => 'Cron 成功执行',
+
+    'update_check' => '检查更新',
+    'update_check_running' => '正在检查更新…',
+    'update_check_version_found' => '发现新版本 #VERSION# 可用。',
+    'update_check_success' => '没有发现更新。',
+    'update_check_failed' => '无法检查更新。',
+
+    'guest_settings_info' => '如果访客模式已启用，下面的设置将应用于访客访问您的网站。',
+];

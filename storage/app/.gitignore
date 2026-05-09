@@ -1,0 +1,6 @@
+*
+!backup-temp/
+!backups/
+!public/
+!temp/
+!.gitignore

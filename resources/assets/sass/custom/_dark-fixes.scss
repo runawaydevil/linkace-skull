@@ -1,0 +1,22 @@
+.form-control {
+
+  &:disabled,
+  &[readonly] {
+    opacity: .5;
+  }
+}
+
+.card {
+  box-shadow: $box-shadow-sm;
+  border-left: 0;
+  border-right: 0;
+  border-color: transparent;
+}
+
+.card-table {
+  padding: 0 1px;
+}
+
+.table thead th {
+  border-top: 0;
+}

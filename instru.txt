@@ -1,0 +1,20 @@
+Set-Location "b:\NetShare\Projetos\LinkAce"
+docker compose up -d --build
+docker compose exec php composer install
+
+# Vite: gera public/build/manifest.json (obrigatório; senão erro "Vite manifest not found")
+# Opção A — sem Node no PC (usa imagem do Compose):
+docker compose --profile build-assets run --rm node sh -lc "npm ci && npm run build"
+# Opção B — com Node instalado no Windows:
+# npm ci
+# npm run build
+
+docker compose exec php php artisan migrate
+
+# Se composer install falhar: nao apagues a pasta vendor (e volume Docker = "Resource busy")
+# Limpar conteudo dentro de vendor:
+# docker compose exec php sh -lc "find /app/vendor -mindepth 1 -maxdepth 1 -exec rm -rf {} +; composer clear-cache; composer install"
+# Ou do zero: docker compose down
+#         docker volume rm linkace_dev_linkace-vendor
+#         docker compose up -d
+#         docker compose exec php composer install

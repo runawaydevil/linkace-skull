@@ -1,0 +1,15 @@
+@import "fonts";
+// Bootstrap import
+@import "bootstrap/scss/functions";
+@import "variables";
+@import "variables-dark";
+@import "third-party/bootstrap/bootstrap5";
+// Tom Select
+@import "third-party/tom-select/variables";
+@import "third-party/tom-select/variables-dark";
+@import "third-party/tom-select/select";
+// Custom styles
+@import "custom/app";
+@import "custom/helper";
+@import "custom/fixes";
+@import "custom/dark-fixes";
